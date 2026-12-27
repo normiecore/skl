@@ -131,7 +131,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `fun` We don't know whether the core is fun
 
 - **Late, it looks like:** more content, more polish, and nobody wants a second go.
-- **Find out early:** say the main action as "do, get, want again" and see if the last part is honest. Play it on paper or with grey boxes. Give the bare action to the owner's hand for two minutes and see whether they stop.
+- **Find out early:** say the main action as "do, get, want again" and see if the last part is honest. Play it on paper or with grey boxes. Give the bare action to the owner's hand for two minutes and see whether they stop. Hold its main choice against [the five tests](#is-this-choice-interesting).
 - **Ways to answer it:** make the action itself pleasant (timing, sound, weight). Put a choice in it, so that doing it again is different. Put a surprise after it. Change the action. Two different cores tried for a day each beat one polished for a week. And say beforehand what would make you stop: a core that three honest tries didn't save is a cheap lesson at this point, and only here.
 - **Still open:** whether it lasts. See `return`.
 - **Settle by stage 2.** *Seen: the trial that was only the feel got the warmest answer of the week.*
@@ -222,7 +222,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 - **Late, it looks like:** a dead end in month two, one move that beats all others, a pile of something with no use.
 - **Find out early:** a table of what comes in and goes out for each hour of play. A script that plays by the rules alone, as soon as a loop repeats.
-- **Ways to answer it:** all numbers in one file. Several ways to get anything needed. Limits that press gently. Let the player set the difficulty. Accept what is lopsided if it's fun and harms nobody.
+- **Ways to answer it:** [Double a number or halve it](#is-it-the-number-or-the-structure), and change the structure if the best move stays the same. All numbers in one file. Several ways to get anything needed. Limits that press gently. Let the player set the difficulty. Accept what is lopsided if it's fun and harms nobody.
 - **Numbers apart from code by stage 3, the script by stage 6.** *Seen: stories that stood still for months.*
 
 ### `everyone` Some people can't play it
@@ -411,6 +411,7 @@ Three rules hold for all of them.
 
 - **One sentence:** what the player does, and what makes it unlike others.
 - **The player's moment:** when and where they play, with how much attention, for how long. "On the couch with the news on" rules out more bad ideas than any genre does.
+- **What kind of game it is, and the two or three feelings it's for.** Every later part has to serve one. [Questions](#first-what-kind-of-game-is-it).
 - **The feeling,** as a short run of moments, such as: notice something, touch it, a lovely view, a surprise.
 - **Three pillars.** Every later idea must serve one.
 - **What it will not be.** Name the usual parts of the genre you are leaving out. This list saves more work than the pillars.
@@ -459,7 +460,7 @@ Two separate questions. A look can be judged in a picture. A feel can't.
 
 ## 3. First playable
 
-**Do, on paper first.** The reward table and the arrows from [why people keep playing](#find-out-early), and [a review by reading](#read-it-before-anyone-plays-it).
+**Do, on paper first.** The reward table and the arrows from [why people keep playing](#find-out-early), [a review by reading](#read-it-before-anyone-plays-it), and each common choice against [the five tests](#is-this-choice-interesting).
 
 **Do.** The smallest full round: begin, do the main thing, get something for it, see a change that stays, stop, come back. Placeholder art is fine where it isn't the point. Rules apart from picture, saves as in [3-engineering.md](#saves-the-one-thing-that-must-not-break), a test for each rule.
 
@@ -513,7 +514,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 ## 6. Depth
 
-**Do.** Read [why people keep playing](#why-people-keep-playing). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
+**Do.** Read [why people keep playing](#why-people-keep-playing). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar, and which of the feelings? Prefer the third use of a thing that exists to a new thing.
 
 - **An order for new things.** Everything can ship at once. The player meets it one at a time, each opened by using the one before.
 - **An automatic player** that lives through weeks or a hundred rounds by the rules alone, in minutes. It finds dead ends, piles of useless stuff, stretches with nothing new, and saves that grow too large. See [3-engineering.md](#the-automatic-player).
@@ -599,6 +600,7 @@ Then choose a way by what is open:
 | Which of a few directions? | [A card](#a-card) |
 | The owner has an idea | [The need behind it](#the-need-behind-it) |
 | Is this new thing any good? | [Borrow a lens](#borrow-a-lens) |
+| Why does this fall flat? | [Is it a good design?](#is-it-a-good-design) |
 | What did we forget? | [Read it before anyone plays it](#read-it-before-anyone-plays-it) |
 | Somebody sent an article or a trend | [True, untrue, ours](#true-untrue-ours) |
 
@@ -635,7 +637,7 @@ Say for each what it lost on the way. Give one number with each: frames a second
 
 The owner says "it's a bit washed, but I don't want just more colour". They have named a symptom.
 
-1. Find the cause first. Look for a bug: it was partly one, both times.
+1. Find the cause first. Look for a bug: it was partly one, both times. With a rule, ask whether [the rule is wrong or how it's presented](#is-the-rule-wrong-or-how-its-presented).
 2. Make four mends that each change **one** thing, beside the untouched picture.
 3. Say in three words what each changes. Leave out the one they told you they don't want.
 
@@ -1256,3 +1258,106 @@ If others are part of why it lasts, and only then:
 **What the script should print:** new things met in each sitting, the longest stretch without one, what piles up, what was never used, when each stage opened, and the share of players who never got there. It has no taste. It finds holes, never fun.
 
 **Balance** works the same way. Keep all numbers in one file, change one kind at a time, and run the same hundred lives before and after.
+
+---
+
+# Is it a good design?
+
+The rest of the guide says when to test and how to decide. This page is for **why** something is fun or falls flat. It is a page of questions. Take the ones that fit, answer them in writing, and let the answers go into `docs/BRIEF.md`, `docs/DESIGN.md` or a decision.
+
+They come from a longer overview of what well-known designers have said, kept as background (`guide/background/game-design-philosophy.md`). You don't need it to use this page. None of the questions has been tried in a game made with this kit yet.
+
+## First: what kind of game is it?
+
+Most design advice was written for games of challenge or competition. Followed to the letter, it spoils a calm one. So answer this first, and read the rest through it. Many games are two of these: say which one leads.
+
+| It is mainly | People come to | Advice to turn round or leave out |
+| --- | --- | --- |
+| **Challenge** | Get better, overcome | Little. Most of it was written for you |
+| **Contest** | Beat someone, or outwit them | Don't bend the odds in secret |
+| **Calm, making, caring** | Rest, shape something, belong | "Put rewards near danger." Put them near curiosity or care. A choice may be about taste, with no right answer |
+| **Story** | Find out, feel something | "The best answer must change." A choice may matter for what it says about the player |
+| **Party, together** | Laugh with others | "Skill should win." Luck and short rounds let everybody in |
+| **Systems, strategy** | Plan, see it unfold | "Keep them guessing." Show nearly everything. The fun is in working out what follows |
+
+## At the start: what should they feel?
+
+1. **Which two or three feelings?** Name them before any feature. For example: tension, wonder, pride in what I made, closeness, cleverness, being at rest, being someone else.
+2. **Which one does this new part serve?** If none, it doesn't go in, however good it is. If it hurts one, say which and why that's worth it.
+3. **Who isn't it for?**
+
+You only make rules. What people do with them, and what they feel, follows from that. So go backwards: the feeling, then what players would be doing when they feel it, then the rule that makes them do that.
+
+## Is this choice interesting?
+
+For each choice a player makes often. Five yeses is an interesting decision:
+
+1. Would two sensible people choose differently?
+2. Do the options differ in kind, and not only in size? 10 or 12 damage is a sum. Slow and strong or quick and weak is a choice.
+3. Do they know enough to think, and too little to be sure?
+4. Does it matter, and can they see what came of it?
+5. Does the best answer change with the situation?
+
+Not everything has to be one. A pleasant action, a choice of colour or a moment of rest is fine as it is. But a choice that pretends to be interesting and isn't, is a fault:
+
+| What you see | What it is | Try |
+| --- | --- | --- |
+| Everyone does the same | One option beats the rest | A cost, a counter, or a place where it fails |
+| A shrug, then a guess | A blind choice | A clue. Show more before you add more |
+| "It made no difference" | A false choice | Cut it, or let it change something small they can see |
+| A long silence | Too many options, or too exact | Fewer. Or less to work out |
+| Experts stop thinking | It's solved | Vary the start. Or change the structure, below |
+| They play it safe and are bored | The dull way works best | Make the way that's fun the way that works |
+
+And of every clever system: finish the sentence "the player enjoys this when they...". If you can only say how clever it is, take it out.
+
+## Is failing fair?
+
+Skip this if nobody can fail. Otherwise ask somebody, right after they did:
+
+1. **Why did that happen?**
+2. **What will you do differently?**
+
+Both answered: it's fair, however hard. "No idea" means the game didn't tell them. "Nothing, it was luck" means it gave them no say.
+
+Two different things to set: whether somebody can see, hear and work the game, and how hard it is once they can. Never make one stand in for the other.
+
+## Is the rule wrong, or how it's presented?
+
+Ask before you rebuild anything. The same rule can feel like a punishment or a gift, because losing something feels larger than gaining as much.
+
+- Could the player say what the rule is? If not, show it better before you change it.
+- Is it told as a loss? Could the same thing honestly be told as a gain?
+- If they understood it fully and still disliked it, the rule is wrong.
+
+Presenting it better never means hiding what it costs.
+
+## Is it the number, or the structure?
+
+**Number: double it or halve it.** A change of 5% drowns in the noise. A factor of two shows whether the number matters at all, and which way is right. Then go halfway back. This is for trials. What players already have is changed gently, and never taken away.
+
+**Structure: no number will save it.** An example you can check:
+
+> You dive for treasure. Each dive adds 3 to your bag. Then you roll a die, and on a 1 you lose the bag. You may stop at any time and keep what you have.
+
+With *T* in the bag, one more dive is worth it on average when 5/6 × (T + 3) is more than T, so while T is under 15. The best play is always "stop at 15". Once somebody sees that, there is nothing left to decide. Now turn the number:
+
+| Chance to lose the bag | Always stop at | Dives |
+| --- | --- | --- |
+| 1 in 12 | 33 | 11 |
+| 1 in 6 | 15 | 5 |
+| 1 in 3 | 6 | 2 |
+
+The rounds get longer or shorter, and it's solved every time. What helps is another structure: everyone dives at once on **one shared tank of air**, and chooses in secret whether to go on. Now the right answer depends on the others, nobody waits for a turn, and my greed is your problem. One change, three faults mended.
+
+**The sign:** if the best move stays the same rule whatever you do to the number, stop tuning.
+
+## When to ask
+
+| Stage | Which |
+| --- | --- |
+| 0, brief | What kind, which feelings, who it isn't for |
+| 2, look and feel | Does the main action give one of those feelings, with nothing else around it? |
+| 3, first playable | Each common choice against the five tests. Is the best move always the same? |
+| 4, first ten minutes | Fairness, after every failure you watch |
+| 6, depth | Every new part: which feeling? Number or structure? Rule or presentation? |

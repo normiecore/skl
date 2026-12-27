@@ -77,7 +77,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `fun` We don't know whether the core is fun
 
 - **Late, it looks like:** more content, more polish, and nobody wants a second go.
-- **Find out early:** say the main action as "do, get, want again" and see if the last part is honest. Play it on paper or with grey boxes. Give the bare action to the owner's hand for two minutes and see whether they stop.
+- **Find out early:** say the main action as "do, get, want again" and see if the last part is honest. Play it on paper or with grey boxes. Give the bare action to the owner's hand for two minutes and see whether they stop. Hold its main choice against [the five tests](8-design.md#is-this-choice-interesting).
 - **Ways to answer it:** make the action itself pleasant (timing, sound, weight). Put a choice in it, so that doing it again is different. Put a surprise after it. Change the action. Two different cores tried for a day each beat one polished for a week. And say beforehand what would make you stop: a core that three honest tries didn't save is a cheap lesson at this point, and only here.
 - **Still open:** whether it lasts. See `return`.
 - **Settle by stage 2.** *Seen: the trial that was only the feel got the warmest answer of the week.*
@@ -168,7 +168,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 - **Late, it looks like:** a dead end in month two, one move that beats all others, a pile of something with no use.
 - **Find out early:** a table of what comes in and goes out for each hour of play. A script that plays by the rules alone, as soon as a loop repeats.
-- **Ways to answer it:** all numbers in one file. Several ways to get anything needed. Limits that press gently. Let the player set the difficulty. Accept what is lopsided if it's fun and harms nobody.
+- **Ways to answer it:** [Double a number or halve it](8-design.md#is-it-the-number-or-the-structure), and change the structure if the best move stays the same. All numbers in one file. Several ways to get anything needed. Limits that press gently. Let the player set the difficulty. Accept what is lopsided if it's fun and harms nobody.
 - **Numbers apart from code by stage 3, the script by stage 6.** *Seen: stories that stood still for months.*
 
 ### `everyone` Some people can't play it

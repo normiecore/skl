@@ -19,6 +19,7 @@ It starts from **problems, not techniques.** Most lost time came from finding so
 | [guide/5-working.md](guide/5-working.md) | How AI sessions share the work, hand over, and don't waste money |
 | [guide/6-lessons.md](guide/6-lessons.md) | What went wrong, what it cost, and where the kit now stops it |
 | [guide/7-lasting.md](guide/7-lasting.md) | Why people keep playing: rewards, pace, depth, coming back |
+| [guide/8-design.md](guide/8-design.md) | Is it a good design? One page of questions, starting with what kind of game it is |
 | [template/](template) | A tiny game that already runs, saves safely, is tested, and has the way to TestFlight built |
 | [KIT-IN-ONE-FILE.md](KIT-IN-ONE-FILE.md) | The rules and the whole guide in one file, for a chat that can't open a repository |
 

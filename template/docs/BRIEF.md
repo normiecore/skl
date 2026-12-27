@@ -6,6 +6,11 @@ One page. The owner has agreed with every line, or it's marked *(suggested)*.
 
 **Who plays, when, where, with how much attention, for how long:**
 
+**What kind of game:** challenge, contest, calm and making, story, party, or systems. Which one leads?
+
+**Two or three feelings it is for.** Every part has to serve one.
+-
+
 **The feeling, as a run of moments:** (such as: notice something, touch it, a lovely view, a surprise)
 
 **Three pillars.** Every idea has to serve one.

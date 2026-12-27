@@ -32,6 +32,7 @@ Three rules hold for all of them.
 
 - **One sentence:** what the player does, and what makes it unlike others.
 - **The player's moment:** when and where they play, with how much attention, for how long. "On the couch with the news on" rules out more bad ideas than any genre does.
+- **What kind of game it is, and the two or three feelings it's for.** Every later part has to serve one. [Questions](8-design.md#first-what-kind-of-game-is-it).
 - **The feeling,** as a short run of moments, such as: notice something, touch it, a lovely view, a surprise.
 - **Three pillars.** Every later idea must serve one.
 - **What it will not be.** Name the usual parts of the genre you are leaving out. This list saves more work than the pillars.
@@ -80,7 +81,7 @@ Two separate questions. A look can be judged in a picture. A feel can't.
 
 ## 3. First playable
 
-**Do, on paper first.** The reward table and the arrows from [why people keep playing](7-lasting.md#find-out-early), and [a review by reading](2-deciding.md#read-it-before-anyone-plays-it).
+**Do, on paper first.** The reward table and the arrows from [why people keep playing](7-lasting.md#find-out-early), [a review by reading](2-deciding.md#read-it-before-anyone-plays-it), and each common choice against [the five tests](8-design.md#is-this-choice-interesting).
 
 **Do.** The smallest full round: begin, do the main thing, get something for it, see a change that stays, stop, come back. Placeholder art is fine where it isn't the point. Rules apart from picture, saves as in [3-engineering.md](3-engineering.md#saves-the-one-thing-that-must-not-break), a test for each rule.
 
@@ -134,7 +135,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 ## 6. Depth
 
-**Do.** Read [why people keep playing](7-lasting.md). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
+**Do.** Read [why people keep playing](7-lasting.md). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar, and which of the feelings? Prefer the third use of a thing that exists to a new thing.
 
 - **An order for new things.** Everything can ship at once. The player meets it one at a time, each opened by using the one before.
 - **An automatic player** that lives through weeks or a hundred rounds by the rules alone, in minutes. It finds dead ends, piles of useless stuff, stretches with nothing new, and saves that grow too large. See [3-engineering.md](3-engineering.md#the-automatic-player).
