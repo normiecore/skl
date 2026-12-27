@@ -42,6 +42,7 @@ Then choose a way by what is open:
 | Which of a few directions? | [A card](#a-card) |
 | The owner has an idea | [The need behind it](#the-need-behind-it) |
 | Is this new thing any good? | [Borrow a lens](#borrow-a-lens) |
+| Why does this fall flat? | [Is it a good design?](8-design.md) |
 | What did we forget? | [Read it before anyone plays it](#read-it-before-anyone-plays-it) |
 | Somebody sent an article or a trend | [True, untrue, ours](#true-untrue-ours) |
 
@@ -78,7 +79,7 @@ Say for each what it lost on the way. Give one number with each: frames a second
 
 The owner says "it's a bit washed, but I don't want just more colour". They have named a symptom.
 
-1. Find the cause first. Look for a bug: it was partly one, both times.
+1. Find the cause first. Look for a bug: it was partly one, both times. With a rule, ask whether [the rule is wrong or how it's presented](8-design.md#is-the-rule-wrong-or-how-its-presented).
 2. Make four mends that each change **one** thing, beside the untouched picture.
 3. Say in three words what each changes. Leave out the one they told you they don't want.
 

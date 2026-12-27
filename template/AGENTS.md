@@ -9,7 +9,7 @@ You are an AI or a person carrying this on. **The owner** decides what it is, ch
 3. [docs/NOW.md](docs/NOW.md): what we're in the middle of.
 4. [docs/BRIEF.md](docs/BRIEF.md). Then, for what you are about to touch: [DECISIONS](docs/DECISIONS.md), [DESIGN](docs/DESIGN.md), [PROMISES](docs/PROMISES.md), [TESTERS](docs/TESTERS.md), [LATER](docs/LATER.md), [CREDITS](docs/CREDITS.md).
 
-The guide behind all this came with the [starter kit](https://github.com/normiecore/skl) and is in `docs/kit`: `0-problems.md` what goes wrong in every game and the earliest moment to find out, `1-path.md` the stages, `2-deciding.md`, `3-engineering.md`, `4-shipping.md`, `5-working.md`, `6-lessons.md`, `7-lasting.md` why people keep playing. Read a stage's part before starting it.
+The guide behind all this came with the [starter kit](https://github.com/normiecore/skl) and is in `docs/kit`: `0-problems.md` what goes wrong in every game and the earliest moment to find out, `1-path.md` the stages, `2-deciding.md`, `3-engineering.md`, `4-shipping.md`, `5-working.md`, `6-lessons.md`, `7-lasting.md` why people keep playing, `8-design.md` questions that show whether a design is good. `background` is for looking things up, not for reading first. Read a stage's part before starting it.
 
 ## Rules
 
