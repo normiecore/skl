@@ -43,7 +43,7 @@ Two at a time, keep one, until one is left. Nobody knows how each was made.
 4. **Know the limits before you start, show them at the end.** For each, note whether the target phone could run it: yes, with cuts, or only as a still. Don't tell during the picks, or you'll be told what they think is allowed. Always tell at the reveal, or something impossible wins unnoticed.
 5. **Keep the last four, not just the winner.** They show what the owner likes in common, and you will need a runner-up.
 
-`python3 tools/knockout.py FOLDER` makes the page: one file, works on a phone, with undo, full-screen view, a reveal, and a button to copy the results.
+`python3 tools/knockout.py FOLDER` in the game's folder makes the page: one file, works on a phone, with undo, full-screen view, a reveal, and a button to copy the result. It takes short films too.
 
 **What to write down:** the last four, what they share, what went out first, and the limits.
 

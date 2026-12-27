@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 KIT = Path(__file__).resolve().parent.parent
-LEAVE = shutil.ignore_patterns(".godot", "build", "build.txt", "__pycache__", "*.uid", "*.import")
+LEAVE = shutil.ignore_patterns(".godot", "build", "build.txt", "__pycache__")
 NAMED = ["kit.json", "README.md", "game/project.godot", "game/export_presets.cfg"]
 
 
