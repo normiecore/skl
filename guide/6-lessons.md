@@ -1,6 +1,6 @@
 # What went wrong, and what stops it now
 
-From one game, over five days. Each line changed how somebody works. **Kept by** says whether the kit enforces it: a *check* stops you, a *gate* asks for proof, a *rule* relies on you.
+From one game, over five days. Each line changed how somebody works, and most could have been found earlier: [the problems](0-problems.md) say when. **Kept by** says whether the kit enforces it: a *check* stops you, a *gate* asks for proof, a *rule* relies on you.
 
 ## Finding the game
 
@@ -54,7 +54,7 @@ From one game, over five days. Each line changed how somebody works. **Kept by**
 ## What worked, so do it again
 
 - **Eight questions with recommendations** on the first evening. Two were changed, the rest stood.
-- **The blind knockout.** It ended an argument about engines in 21 taps.
+- **Comparing looks without saying how they were made.** It ended an argument about engines in 21 taps.
 - **A trial that is only the feel.** The one that followed the first rejection got the warmest answer of the week.
 - **Naming the moment of delight** and using its shape again: notice, touch, a lovely view, a surprise.
 - **Several small builds a day** at the start. Testers' words arrived while the reasons were still fresh.

@@ -15,11 +15,27 @@ Most stalls come from sorting wrong. Asking about details tires the owner. Decid
 
 **When you can't wait.** Go on with the option you recommend if it can be undone, and say that you have.
 
-## Which method, for which question of taste
+## Settling taste cheaply
+
+**The problem.** Nobody can say in words what they want to look at or hold. They know it when they meet it. If they first meet it in the finished game, it is made twice.
+
+So the aim is the owner's honest reaction, to the real question, before anything rests on the answer. Any way of getting it will do. It is good when:
+
+- **It asks one thing.** Everything else is the same, or they judge that instead.
+- **It is as rough as it can be,** and no rougher. Mood can be judged from a picture, movement only by moving, comfort only on the phone in the hand.
+- **What could sway them is out of sight:** who made it, how, how long it took, which one you like.
+- **What can't be done is said** before the choice counts. A favourite the phone can't run is a disappointment you arranged.
+- **It leaves a reason,** not only a winner, so the next hundred small choices follow from it.
+
+Then choose a way by what is open:
+
 
 | The question | Method |
 | --- | --- |
-| What should the whole thing look like? | [Blind knockout](#the-blind-knockout), then [live finalists](#live-finalists) |
+| What do they love at all? | Ten pictures or games from elsewhere, and "what about it?" for each. An hour, nothing made |
+| What should the whole thing look like, with the field wide open? | Many rough looks, compared [without saying how each was made](#the-blind-knockout) |
+| Which of a few that could really be built? | [Live finalists](#live-finalists) on the phone |
+| Will the style hold across the game? | One finished corner, with one of each kind of thing in it |
 | It's nearly right, but something is off | [One fault, four mends](#one-fault-four-mends) |
 | How should it move, turn, feel, sound? | [Trial in the hand](#trial-in-the-hand) |
 | Is this change better? | Before and after, same view, same light, side by side |
@@ -29,6 +45,8 @@ Most stalls come from sorting wrong. Asking about details tires the owner. Decid
 | Somebody sent an article or a trend | [True, untrue, ours](#true-untrue-ours) |
 
 ---
+
+These are ways that worked once, or are known to work. Replace any of them with something better for your question.
 
 ### The blind knockout
 

@@ -2,7 +2,7 @@
  {"stage": 0, "name": "Brief", "asks": "What is this, and for whom?", "gates": {
   "brief-agreed": "The owner has read docs/BRIEF.md and said yes, or changed it",
   "opening-decisions": "All eight opening decisions are answered in docs/DECISIONS.md, each marked as the owner's or the AI's",
-  "risks-listed": "docs/RISKS.md has five risks, each with the smallest test that would tell"}},
+  "problems-sorted": "Every problem in tools/path.py problems has a test planned, an answer, or a reason why it doesn't apply. Say which comes first and why"}},
  {"stage": 1, "name": "Pipe", "asks": "Can we get anything onto a real phone?", "gates": {
   "checks-green": "A pull request ran the checks on GitHub and passed",
   "main-locked": "Main takes only pull requests with green checks",

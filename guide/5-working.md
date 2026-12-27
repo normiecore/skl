@@ -12,7 +12,7 @@ Most of the game is written by AI sessions that forget everything when they end.
 | `docs/DECISIONS.md` | Each choice, with its reason and whose it was | With each choice |
 | `docs/DESIGN.md` | How it looks, feels and guides, as rules | When a choice makes a rule |
 | `docs/PROMISES.md` | What must hold, and its proof | With each promise and each proof |
-| `docs/RISKS.md` | What could sink it, and what we know by now | Each week |
+| `python3 tools/path.py problems` | What could go wrong, how we'll find out, what we know by now. Kept in `docs/path-log.json` | With each test, and looked at each week |
 | `docs/TESTERS.md` | What people said, and what came of it | With each report |
 
 - **One home for each fact.** Everything else links there. Two copies disagree within a day.
@@ -23,7 +23,7 @@ Most of the game is written by AI sessions that forget everything when they end.
 ## One session's day
 
 1. `python3 tools/path.py` and `docs/NOW.md`. Look at open pull requests.
-2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what was decided, the steps. Half a page. Small mends need none.
+2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what we're least sure of and how we'll find out, what was decided, the steps. Half a page. The [five questions](0-problems.md#before-each-piece-of-work) are the short form. Small mends need none.
 3. Work on a branch. Run the tests you touched as you go, and all of them once before you push. That costs nothing. GitHub's do.
 4. **Save part-way,** at least each time a step is done and before anything long. Unfinished code on a branch is fine. An allowance can run out in the middle of a sentence.
 5. Mark the pull request ready when it is finished. That is when the full check runs.

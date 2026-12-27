@@ -4,13 +4,16 @@ From an idea to a public beta by the same steps each time, for any kind of game 
 
 It was made from what went right and wrong in one real iPhone game: about five days from the first message to Apple's review of the open beta, a little over 400 changes and 1,900 test runs. The kit keeps **how things were decided and why**, and the parts that worked. It leaves out what that game happened to choose.
 
+It starts from **problems, not techniques.** Most lost time came from finding something out late that could have been found out early and cheaply. So the kit moves the finding out to the front, and leaves you free in how to answer.
+
 ## What is in it
 
 | | |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Where an AI starts. The rules on one page |
+| [guide/0-problems.md](guide/0-problems.md) | **The middle of it.** The problems every game meets, the earliest moment each can be found out, and several ways to answer it |
 | [guide/1-path.md](guide/1-path.md) | Nine stages, from idea to public beta. Each says what to do, who decides, and what must be true before going on |
-| [guide/2-deciding.md](guide/2-deciding.md) | How to choose, above all in matters of taste: blind knockouts, trials in the hand, questions that can be answered from a phone |
+| [guide/2-deciding.md](guide/2-deciding.md) | How to choose: who decides what, how to settle taste before it is expensive, how to say how sure you are |
 | [guide/3-engineering.md](guide/3-engineering.md) | The game as a system: promises and what proves them, budgets, saves, tests |
 | [guide/4-shipping.md](guide/4-shipping.md) | Apple, TestFlight and the public beta, in the order that avoids waiting |
 | [guide/5-working.md](guide/5-working.md) | How AI sessions share the work, hand over, and don't waste money |

@@ -10,7 +10,7 @@ You are helping **the owner** make a game, from idea to public beta. This page i
 
 ## Starting a new game
 
-1. **Read** [guide/1-path.md](guide/1-path.md) and [guide/2-deciding.md](guide/2-deciding.md) in full. Skim the headings of the others, so you know what is there.
+1. **Read** [guide/0-problems.md](guide/0-problems.md) and [guide/1-path.md](guide/1-path.md) in full. Skim the headings of the others, so you know what is there.
 2. **Get the brief** (stage 0 of the path). Take what the owner has said already and fill in the rest with your own suggestions. Ask only what you can't suggest, all in one message, each with your recommendation, so that "go with yours" is a full answer.
 3. **Make the game's folder:** `python3 tools/new_game.py "Name" --bundle com.owner.codename --to ../folder`. The bundle ID can never change once Apple has it, so use a neutral code name and not the title. Put the folder in a new **private** repository. Ask before making one if you weren't told to.
 4. **From then on work there.** Its `AGENTS.md` has the daily rules, and `python3 tools/path.py` says what stage it is at and what is still open.
@@ -21,9 +21,9 @@ If you can't run commands, do stages 0 and 2 in the chat, write out `docs/BRIEF.
 
 1. **Sort every choice before you make it.** A fact: look it up or measure it. A detail that can be undone: decide, do it, say so. Taste: show, don't describe. Money, accounts, law, anything public, a new direction: the owner decides. [How](guide/2-deciding.md)
 2. **An idea from the owner is an example of a need.** Say what a player is missing, name an answer the owner didn't, recommend one. A fault, a "yes" or "do X" is different: do it.
-3. **The riskiest thing first.** What could sink the game gets the smallest test that would show it, before anything is built on top.
+3. **Find out early.** For whatever could go wrong, take the earliest moment and the cheapest test that would show it, before anything is built on top. The worst and least sure first. [How](guide/0-problems.md)
 4. **Nothing is proven until it ran where it will run.** Say which it was: measured on the phone, measured on a computer, estimated, or not known.
-5. **Every promise has a check.** When something breaks, mend it, find everything like it, and add the rule to the cheapest check that would have caught it.
+5. **Every promise has a check.** When something breaks, mend it, find everything like it, ask for the earliest moment it could have been found, and put the check there.
 6. **Never lose what a player made.** Not in an update, not on a full phone, not in a file you can't read.
 7. **People's attention is the dearest test there is.** Use it for whether it's good. Find what's broken yourself.
 8. **A person who gets stuck has found a fault in the game.** Never answer with an explanation for the owner to pass on.

@@ -2,6 +2,8 @@
 
 Nine stages. Each has a **gate**: a few things that must be true before the next stage leans on it. In a game made from the kit, `python3 tools/path.py` keeps track, and every gate is closed with its proof.
 
+The stages exist to settle [the problems every game meets](0-problems.md) early. If one of them would be settled sooner or cheaper by another order, change the order.
+
 Three rules hold for all of them.
 
 - **A gate is closed by evidence.** A picture, a number, a build number, the owner's words. "Done" is no evidence.
@@ -37,14 +39,14 @@ Three rules hold for all of them.
 
 Then answer the **opening decisions**, each with your recommendation, in one message: 1. flat or 3D, and does the view move? 2. the two or three verbs the player does most, 3. what the player is on the screen (a hand, a character, a thing), 4. real time, game time or turns, 5. alone, or with others, and if others then live or not, 6. how the phone is held, with one hand or two, 7. how small the first release is, 8. how it earns, or that it doesn't.
 
-Then write `docs/RISKS.md`: the five things most likely to sink this game, and the smallest test that would tell. Order by "how bad" times "how unsure".
+Then go down [the problems](0-problems.md#using-the-list-for-your-game) with `python3 tools/path.py problems`. For each: the test that will tell, the answer you already have, or why it doesn't apply. Add the two or three this kind of game dies of. Choose the worst and least sure one to test first, even if that means a trial before stage 1.
 
 **Why.** Eight questions answered in one sitting gave enough to start on the same evening. The time to pay for a wrong answer to 5 and 6 is now: playing together and the way the phone is held touch every part.
 
 **Gate**
 - `brief-agreed` The owner has read the page and said yes, or changed it.
 - `opening-decisions` All eight have an answer in `docs/DECISIONS.md`, each marked as the owner's or the AI's.
-- `risks-listed` Five risks, each with the smallest test that would tell.
+- `problems-sorted` Every problem has a test planned, an answer, or a reason why it doesn't apply, and you can say which comes first.
 
 ## 1. Pipe
 
@@ -61,7 +63,7 @@ Then write `docs/RISKS.md`: the five things most likely to sink this game, and t
 
 Two separate questions. A look can be judged in a picture. A feel can't.
 
-**Do, look.** A blind knockout, see [2-deciding.md](2-deciding.md#the-blind-knockout). Then make the best two to four run live **on the phone** and let the owner choose again. Only that second choice counts.
+**Do, look.** Find out what the owner wants to look at before anything is made in that style. How depends on what is open: [settling taste cheaply](2-deciding.md#settling-taste-cheaply). Whatever the way, it ends the same: the finalists run live **on the phone**, inside the drawing limits, and only that choice counts.
 
 **Do, feel.** Build the one action the player will do most, and the camera, as a bare trial with nothing around it. Give it weight: it answers at once, moves, sounds and settles. Let the owner play with it for two minutes, say nothing, and ask what they expected to happen.
 

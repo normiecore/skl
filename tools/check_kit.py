@@ -12,7 +12,7 @@ from pathlib import Path
 
 KIT = Path(__file__).resolve().parent.parent
 ONE = KIT / "KIT-IN-ONE-FILE.md"
-PARTS = ["AGENTS.md"] + [f"guide/{n}" for n in ("1-path.md", "2-deciding.md", "3-engineering.md", "4-shipping.md", "5-working.md", "6-lessons.md")]
+PARTS = ["AGENTS.md"] + [f"guide/{n}" for n in ("0-problems.md", "1-path.md", "2-deciding.md", "3-engineering.md", "4-shipping.md", "5-working.md", "6-lessons.md")]
 LINK = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
 # Shapes of private things. Names can't be known here, because writing them down would give them away.
 PRIVATE = {
@@ -84,6 +84,10 @@ def wrong():
     for gate in known:
         if f"`{gate}`" not in path:
             yield f"guide/1-path.md doesn't explain the gate {gate}"
+    told = (KIT / "guide/0-problems.md").read_text(encoding="utf-8")
+    listed = {(p["id"], p["problem"]) for p in json.loads((KIT / "template/docs/problems.json").read_text(encoding="utf-8"))}
+    if listed != set(re.findall(r"^### `([\w-]+)` (.+)$", told, re.M)):
+        yield "guide/0-problems.md and template/docs/problems.json don't list the same problems"
     for tool in set(re.findall(r"(?:python3 )?((?:tools|scripts)/[\w-]+\.(?:py|sh))", "\n".join(t for n, t in texts.items() if n.endswith(".md")))):
         if not any((KIT / where / tool).exists() for where in ("", "template")):
             yield f"the guide speaks of {tool}, which isn't there"
