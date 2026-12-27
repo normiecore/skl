@@ -1,0 +1,38 @@
+[
+ {"stage": 0, "name": "Brief", "asks": "What is this, and for whom?", "gates": {
+  "brief-agreed": "The owner has read docs/BRIEF.md and said yes, or changed it",
+  "opening-decisions": "All eight opening decisions are answered in docs/DECISIONS.md, each marked as the owner's or the AI's",
+  "risks-listed": "docs/RISKS.md has five risks, each with the smallest test that would tell"}},
+ {"stage": 1, "name": "Pipe", "asks": "Can we get anything onto a real phone?", "gates": {
+  "checks-green": "A pull request ran the checks on GitHub and passed",
+  "main-locked": "Main takes only pull requests with green checks",
+  "on-a-phone": "The placeholder was installed from TestFlight on the owner's phone. Give the build number"}},
+ {"stage": 2, "name": "Look and feel", "asks": "Does it look and move like something I want?", "gates": {
+  "look-chosen": "Chosen from things running on a phone, with what it beat and why",
+  "look-affordable": "Frames a second on a real phone, in the heaviest scene we can fake",
+  "feel-chosen": "The owner used the main action and the camera by hand and wants to keep them"}},
+ {"stage": 3, "name": "First playable", "asks": "Is the core worth repeating?", "gates": {
+  "round-complete": "One whole round can be played on a phone, from a fresh start",
+  "save-survives": "A game saved by the last build opens in this one, and a damaged one isn't written over",
+  "second-go": "Somebody finished a round and chose to start another. What did they say?"}},
+ {"stage": 4, "name": "First ten minutes", "asks": "Does a stranger get it without help?", "gates": {
+  "first-ten-measured": "The five numbers of the first ten minutes, from a fresh start on the current build",
+  "stranger-watched": "One person who never saw it did one errand unaided, watched in silence"}},
+ {"stage": 5, "name": "First testers", "asks": "What do real people do with it?", "gates": {
+  "testers-playing": "At least three people opened it on two different days",
+  "feedback-flows": "One piece of feedback and the crash counts arrived without anybody passing them on",
+  "reports-swept": "Every report is mended, turned down with a reason, or listed in docs/TESTERS.md"}},
+ {"stage": 6, "name": "Depth", "asks": "Why come back tomorrow, and next month?", "gates": {
+  "reason-to-return": "One sentence: why someone opens it on day 2, 7 and 30, or in round 2, 10 and 50",
+  "long-play-clean": "The automatic player got through the length we promise: no dead end, no error, a sound save",
+  "came-back": "At least two testers came back on their own on a later day. How do we know?"}},
+ {"stage": 7, "name": "Harden", "asks": "Will it hold up?", "gates": {
+  "promises-proven": "Every line of docs/PROMISES.md is proven on this version, or says why not",
+  "twenty-minutes": "Frames, longest pause and heat after 20 minutes on a real phone",
+  "privacy-true": "The privacy page says what leaves the phone, and the owner said yes to the words"}},
+ {"stage": 8, "name": "Public beta", "asks": "May strangers in?", "gates": {
+  "pages-public": "Privacy and support pages are online at the game's own address",
+  "review-passed": "Apple's beta review approved this build",
+  "owner-go": "The owner said go for the public link, in so many words",
+  "can-stop": "The link was switched off and on once, and we know how to send a mend within the hour"}}
+]

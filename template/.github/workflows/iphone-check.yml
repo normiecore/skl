@@ -1,0 +1,55 @@
+name: iPhone check
+
+# Compiles the iPhone app without signing it and opens it in a simulator. Mac time costs ten times as much as Linux, so this
+# runs by itself only when what it is built from changes. Every TestFlight build does the same before it uploads.
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - '.github/workflows/iphone-check.yml'
+      - 'game/export_presets.cfg'
+      - 'game/project.godot'
+      - 'game/core/save_file.gd'
+      - 'scripts/*ios*'
+      - 'scripts/install-godot.sh'
+      - 'scripts/check_bundle.py'
+      - 'scripts/try-in-simulator.sh'
+      - 'native/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: iphone-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  open:
+    name: Compile and open
+    if: ${{ !github.event.pull_request.draft }}
+    runs-on: xcode-27
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/godot-for-games
+          key: godot-${{ runner.os }}-${{ hashFiles('scripts/install-godot.sh', 'scripts/godot.sha512') }}
+      - name: Use the released Xcode
+        run: |
+          if [ -d /Applications/Xcode_27.app ]; then sudo xcode-select -s /Applications/Xcode_27.app; fi
+          xcodebuild -version
+      - run: scripts/export-ios.sh 1.1
+      - run: scripts/archive-ios.sh 1.1 CODE_SIGNING_ALLOWED=NO
+      - name: Open it in a simulator
+        timeout-minutes: 25
+        run: scripts/try-in-simulator.sh build/Game.xcarchive/Products/Applications/Game.app
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: iphone-logs
+          path: |
+            build/*.log
+            build/simulator/*.log*
+          retention-days: 7

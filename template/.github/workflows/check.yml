@@ -1,0 +1,56 @@
+name: Check
+
+# Everything a computer can prove, on Linux. Runs once a pull request is ready, not on every push to a draft, and before
+# every build. Main is not tested again after a merge: the build does that for its own commit.
+# When this takes more than about 8 minutes, share the tests out: a matrix with scripts/test.py --part N/M, and let the job
+# called Checks wait for all of them.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_call:
+    inputs:
+      commit:
+        type: string
+        default: ""
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Tests and export
+    if: ${{ !github.event.pull_request.draft }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.commit }}
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/godot-for-games
+          key: godot-${{ runner.os }}-${{ hashFiles('scripts/install-godot.sh', 'scripts/godot.sha512') }}
+      - run: scripts/test.py
+      - name: Export the Xcode project
+        if: success() || failure()  # So one run shows every kind of trouble.
+        run: scripts/export-ios.sh
+
+  # Main is locked on this name. It stands for everything above, so what is above can change without touching the lock.
+  # always() matters: GitHub counts a check that was skipped as passed, and a draft must not pass.
+  checks:
+    name: Checks
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          TEST: ${{ needs.test.result }}
+        run: |
+          echo "Tests and export: $TEST. A draft is not tested: mark the pull request ready when it is finished."
+          [ "$TEST" = success ]

@@ -1,0 +1,148 @@
+name: TestFlight
+
+# Tests, builds, opens, signs and uploads. Start it from Actions > TestFlight > Run workflow, on main, or on a branch called
+# release/... that has only a mend on top of what testers have. How to set it up is in docs/kit/4-shipping.md.
+on:
+  workflow_dispatch:
+    inputs:
+      outside:
+        description: People outside the team may have it later. It still goes to nobody but the team until Friends beta sends it.
+        type: boolean
+        default: false
+      rehearse:
+        description: Build and sign, and stop before the upload. For trying something new that Apple has to sign.
+        type: boolean
+        default: false
+      store_version:
+        description: Leave empty for testers. For the App Store, its version, such as 1.0.0. This uploads and never submits.
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    # On Linux and before the tests, so that a hold or something missing shows in seconds.
+    name: Hold, notes and Apple setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: read
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check_branch.py
+      - name: Sending is not on hold
+        if: ${{ !inputs.rehearse }}
+        run: python3 scripts/check_hold.py "$GITHUB_SHA"
+      - name: The release notes are about this build
+        if: ${{ !inputs.rehearse }}
+        run: python3 scripts/release_notes.py check
+      - run: python3 scripts/check_apple_setup.py
+
+  checks:
+    name: Every test on this commit
+    needs: preflight
+    uses: ./.github/workflows/check.yml
+    with:
+      commit: ${{ github.sha }}
+
+  upload:
+    name: Build, open, sign and upload
+    needs: checks
+    runs-on: xcode-27
+    timeout-minutes: 60
+    env:
+      STORE_VERSION: ${{ inputs.store_version }}
+      OUTSIDE: ${{ inputs.outside }}
+      REHEARSE: ${{ inputs.rehearse }}
+    outputs:
+      build: ${{ steps.number.outputs.build }}
+    concurrency:
+      group: testflight
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/godot-for-games
+          key: godot-${{ runner.os }}-${{ hashFiles('scripts/install-godot.sh', 'scripts/godot.sha512') }}
+      - name: Build number
+        id: number
+        # From the clock (UTC), so it always goes up. Apple turns down a repeated or lower number.
+        run: |
+          number="$(date -u +%Y%m%d).$((10#$(date -u +%H%M)))"
+          echo "BUILD_NUMBER=$number" >> "$GITHUB_ENV"
+          echo "build=$number" >> "$GITHUB_OUTPUT"
+      - name: Use the released Xcode
+        # Apple does not take uploads from beta versions.
+        run: |
+          if [ -d /Applications/Xcode_27.app ]; then sudo xcode-select -s /Applications/Xcode_27.app; fi
+          xcodebuild -version
+      - run: scripts/export-ios.sh "$BUILD_NUMBER"
+      - name: Compile and check
+        # Signed ad hoc here, which needs no certificate. The upload signs it for distribution.
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: >-
+          scripts/archive-ios.sh "$BUILD_NUMBER" DEVELOPMENT_TEAM="$APPLE_TEAM_ID"
+          CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY=- AD_HOC_CODE_SIGNING_ALLOWED=YES
+      - name: Open the finished app in a simulator
+        timeout-minutes: 25
+        run: scripts/try-in-simulator.sh build/Game.xcarchive/Products/Applications/Game.app
+      - name: Sign and upload
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: scripts/upload-testflight.sh
+      - name: Why Apple refused
+        if: failure()
+        run: scripts/why-refused.sh
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: testflight-logs
+          path: |
+            build/*.log
+            build/simulator/*.log*
+          retention-days: 7
+
+  label:
+    # A job of its own, so the one that may write here never sees Apple's keys.
+    name: Label the code with the build number
+    needs: upload
+    if: ${{ !inputs.rehearse }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: build-${{ needs.upload.outputs.build }}
+        run: gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$GITHUB_SHA" --jq .ref
+
+  notes:
+    # Waits for Apple on Linux, so no Mac stands idle. When it is green, testers can install the build.
+    name: Put the release notes in TestFlight
+    needs: upload
+    if: ${{ !inputs.rehearse }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      BUILD: ${{ needs.upload.outputs.build }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/release_notes.py send "$BUILD"

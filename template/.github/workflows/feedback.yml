@@ -1,0 +1,33 @@
+name: Feedback
+
+# What testers sent through TestFlight becomes issues here, and the log says how often the newest builds crashed.
+# It does nothing until the variable TESTERS is 1: Settings > Secrets and variables > Actions > Variables. Set it with the
+# first testers. Every three hours is about 250 minutes of Linux a month.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"  # GitHub often starts these late.
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: feedback
+
+jobs:
+  collect:
+    name: Collect
+    if: ${{ vars.TESTERS == '1' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/feedback.py
+      - name: Crashes of the newest builds
+        if: success() || failure()
+        run: python3 scripts/tester_crashes.py

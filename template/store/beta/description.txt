@@ -1,0 +1,3 @@
+Say in two short paragraphs what the player does and what is lovely about it.
+
+This is a test version, so expect rough edges. What you make is kept on your phone, and new versions keep it. Deleting the game deletes it.

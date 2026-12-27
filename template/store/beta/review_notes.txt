@@ -1,0 +1,6 @@
+No sign-in is needed, so there is no demo account. The game has no ads and no purchases.
+
+To see the main parts in about five minutes:
+1. ...
+
+The game was built with Godot, which includes camera and microphone code. The game uses neither and never asks for permission.
