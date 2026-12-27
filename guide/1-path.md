@@ -39,6 +39,8 @@ Three rules hold for all of them.
 
 Then answer the **opening decisions**, each with your recommendation, in one message: 1. flat or 3D, and does the view move? 2. the two or three verbs the player does most, 3. what the player is on the screen (a hand, a character, a thing), 4. real time, game time or turns, 5. alone, or with others, and if others then live or not, 6. how the phone is held, with one hand or two, 7. how small the first release is, 8. how it earns, or that it doesn't.
 
+Say in the brief [what lasting means here](7-lasting.md#first-what-should-lasting-mean-here), and what the game will never do to keep people.
+
 Then go down [the problems](0-problems.md#using-the-list-for-your-game) with `python3 tools/path.py problems`. For each: the test that will tell, the answer you already have, or why it doesn't apply. Add the two or three this kind of game dies of. Choose the worst and least sure one to test first, even if that means a trial before stage 1.
 
 **Why.** Eight questions answered in one sitting gave enough to start on the same evening. The time to pay for a wrong answer to 5 and 6 is now: playing together and the way the phone is held touch every part.
@@ -77,6 +79,8 @@ Two separate questions. A look can be judged in a picture. A feel can't.
 - `feel-chosen` The owner has used the main action and the camera by hand and wants to keep them.
 
 ## 3. First playable
+
+**Do, on paper first.** The reward table and the arrows from [why people keep playing](7-lasting.md#find-out-early), and [a review by reading](2-deciding.md#read-it-before-anyone-plays-it).
 
 **Do.** The smallest full round: begin, do the main thing, get something for it, see a change that stays, stop, come back. Placeholder art is fine where it isn't the point. Rules apart from picture, saves as in [3-engineering.md](3-engineering.md#saves-the-one-thing-that-must-not-break), a test for each rule.
 
@@ -130,7 +134,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 ## 6. Depth
 
-**Do.** Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
+**Do.** Read [why people keep playing](7-lasting.md). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
 
 - **An order for new things.** Everything can ship at once. The player meets it one at a time, each opened by using the one before.
 - **An automatic player** that lives through weeks or a hundred rounds by the rules alone, in minutes. It finds dead ends, piles of useless stuff, stretches with nothing new, and saves that grow too large. See [3-engineering.md](3-engineering.md#the-automatic-player).
@@ -147,7 +151,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 **Do.** Freeze: nothing new, only mends. Go down `docs/PROMISES.md` and prove every line on the **exact version** that goes out: strangers' touches, damaged saves, saves from every earlier build, largest words, smallest phone, no sound, no network, a full phone, a call in the middle. Measure a real phone for 20 minutes, warm.
 
-Write down what leaves the phone, and make the privacy page say exactly that.
+Write down what leaves the phone, and make the privacy page say exactly that. Go through `docs/CREDITS.md`: every licence that asks to be named is shown in the game, the engine's first.
 
 **Gate**
 - `promises-proven` Every line of `docs/PROMISES.md` has a proof from this version, or a written "not proven, because".

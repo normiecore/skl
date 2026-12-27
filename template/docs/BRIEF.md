@@ -13,6 +13,12 @@ One page. The owner has agreed with every line, or it's marked *(suggested)*.
 2.
 3.
 
+**It lasts because:** it ends well, you get better, it's never the same twice, it becomes yours, your friends are there, or the story goes on. Choose one, and say for how long.
+
+**What it will never do to keep or charge people:**
+
+**Where it runs:** which devices, the oldest one, how it is held, which stores now and maybe later.
+
 **What it will not be.** Usual parts of games like this that we leave out, and why.
 -
 

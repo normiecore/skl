@@ -13,6 +13,8 @@ Most of the game is written by AI sessions that forget everything when they end.
 | `docs/DESIGN.md` | How it looks, feels and guides, as rules | When a choice makes a rule |
 | `docs/PROMISES.md` | What must hold, and its proof | With each promise and each proof |
 | `python3 tools/path.py problems` | What could go wrong, how we'll find out, what we know by now. Kept in `docs/path-log.json` | With each test, and looked at each week |
+| `docs/LATER.md` | Ideas kept for later, in the owner's words | When one comes |
+| `docs/CREDITS.md` | Whose work is in the game, under which licence | The day it is added |
 | `docs/TESTERS.md` | What people said, and what came of it | With each report |
 
 - **One home for each fact.** Everything else links there. Two copies disagree within a day.
@@ -23,11 +25,25 @@ Most of the game is written by AI sessions that forget everything when they end.
 ## One session's day
 
 1. `python3 tools/path.py` and `docs/NOW.md`. Look at open pull requests.
-2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what we're least sure of and how we'll find out, what was decided, the steps. Half a page. The [five questions](0-problems.md#before-each-piece-of-work) are the short form. Small mends need none.
+2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what we're least sure of and how we'll find out, what was decided, the steps. Half a page. The [six questions](0-problems.md#before-each-piece-of-work) are the short form. Small mends need none.
 3. Work on a branch. Run the tests you touched as you go, and all of them once before you push. That costs nothing. GitHub's do.
 4. **Save part-way,** at least each time a step is done and before anything long. Unfinished code on a branch is fine. An allowance can run out in the middle of a sentence.
 5. Mark the pull request ready when it is finished. That is when the full check runs.
 6. Before you stop: `NOW.md` says the next step so exactly that somebody else could do it.
+
+## When ideas come faster than they can be built
+
+A good owner sends ten a day. Building each as it comes gives ten half things. Losing one costs trust.
+
+1. **Answer each the same day:** now, after this, later, or no and why. A fault people meet comes before any idea.
+2. **"Later" is a list** in `docs/LATER.md`, in the owner's words, with the day. Nobody starts from it without a yes.
+3. **Look for the one behind several.** Five wishes about the bag were one problem: choosing from many things.
+4. **Every so often, go through all of it together:** what has the same cause, what is still true, what did we promise and forget?
+5. **Say what an idea pushes out.** "This in the next build means that isn't." Then the owner chooses.
+
+## Changing the AI
+
+Another account, or another maker's AI, should be able to carry on tomorrow. It will if the reasons are in the repository as well as the results. Pages, pictures and chats that live with one AI aren't there for the next, and it won't tell you so: it will make a thinner version and sound just as sure. Try the change once, early, when nothing hangs on it.
 
 ## Several sessions at once
 

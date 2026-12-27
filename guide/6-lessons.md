@@ -25,6 +25,20 @@ From one game, over five days. Each line changed how somebody works, and most co
 | Pages without a way back, and words cut off on small phones | Found by testers, one page at a time | Every page is checked on every size | Check: `fits_test` |
 | Mended the one object a tester named | The same fault was reported on three more | Find everything like it | Gate 5 |
 
+| The bag and the friends list were made for ten things and got many more | Both designed again | Fill every page with ten times as much before calling it done | Rule |
+| Answering a message sent the player home and closed the page | Found by going through it part by part, and not by a test | Try being interrupted in the middle of everything | Rule |
+| Words said "only the light changes", and by then it changed more | Players told something untrue | Hold every sentence against the game before a build | Rule |
+| Faults were looked for by playing only | 36 of 52 reports could have been found by reading first | [A review by reading](2-deciding.md#read-it-before-anyone-plays-it) before anything is built | Stage 3 |
+
+## Keeping people
+
+| What happened | What it cost | The rule | Kept by |
+| --- | --- | --- | --- |
+| 280 things to make, and only 6% used something the player had made | A late rebuild of how crafts connect | Draw the arrows before the second craft | Rule |
+| Long evenings met 90 new things on the first one, and had 3 left after the third | The most eager players ran dry first | Plan for a short player and a long one | Gate 6 |
+| "When is this finished?", about the activity people liked most | A redesign of something already loved | Show how much is left, in the thing itself | Rule |
+| Friends had to be online at the same minute | The owner called it impractical, and it was built again | Design for people who are busy | Rule |
+
 ## Building
 
 | What happened | What it cost | The rule | Kept by |
@@ -48,6 +62,7 @@ From one game, over five days. Each line changed how somebody works, and most co
 | "Don't send yet" was a note | It took luck that no session missed it | A hold that the build itself reads | Check: `check_hold.py` |
 | A new service wasn't linked to the app at Apple, and the error said something else | An hour and a half, with testers waiting | Rehearse signing the day a service is added, not the day of the build | Rule |
 | Crashes at 11 at night were noticed at 10 the next morning, by chance | Ten hours of testers crashing | Collected by itself, every few hours | `feedback.yml` |
+| Invitations and pages showed the address of the code | Players' first sight of the game was a repository. Old links point there still | Every link goes through the game's own address from the first build | Rule |
 | Another account couldn't open the first one's pages, and drew its own thin version | Trust, and a rebuild of the notes | The repository is the only memory | Rule |
 | The owner's yes, wait, no and stop came within one minute | Nothing, because nothing had been started | After "wait", nothing outward until a new go | Rule |
 

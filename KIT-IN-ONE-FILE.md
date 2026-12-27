@@ -97,13 +97,14 @@ Moving earlier means moving the **learning**, not nailing everything down on day
 
 ### Before each piece of work
 
-Five questions, five minutes. They are the same idea, small.
+Six questions, five minutes. They are the same idea, small.
 
 1. What is the player's problem here, and how do we know they have it?
-2. What must be true for this to work? Which of those are we least sure of?
-3. What is the cheapest thing that could show us wrong, before we build?
-4. What does it touch: saves, speed, the first ten minutes, someone else's system?
-5. How will we know it worked, and how would we take it back?
+2. Who has solved this well, in games or elsewhere? What did players of those complain about?
+3. What must be true for this to work? Which of those are we least sure of?
+4. What is the cheapest thing that could show us wrong, before we build?
+5. What does it touch: saves, speed, the first ten minutes, people who already play, someone else's system?
+6. How will we know it worked, and how would we take it back?
 
 And when something is found late, the last question of every mend: **what is the earliest moment this could have been found?** Put the check there.
 
@@ -131,7 +132,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 - **Late, it looks like:** more content, more polish, and nobody wants a second go.
 - **Find out early:** say the main action as "do, get, want again" and see if the last part is honest. Play it on paper or with grey boxes. Give the bare action to the owner's hand for two minutes and see whether they stop.
-- **Ways to answer it:** make the action itself pleasant (timing, sound, weight). Put a choice in it, so that doing it again is different. Put a surprise after it. Change the action. Two different cores tried for a day each beat one polished for a week.
+- **Ways to answer it:** make the action itself pleasant (timing, sound, weight). Put a choice in it, so that doing it again is different. Put a surprise after it. Change the action. Two different cores tried for a day each beat one polished for a week. And say beforehand what would make you stop: a core that three honest tries didn't save is a cheap lesson at this point, and only here.
 - **Still open:** whether it lasts. See `return`.
 - **Settle by stage 2.** *Seen: the trial that was only the feel got the warmest answer of the week.*
 
@@ -144,7 +145,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 ### `taste` The look and feel are settled late, by talking
 
-- **Late, it looks like:** "it feels cheap", round after round, and art made twice.
+- **Late, it looks like:** "it feels cheap", round after round, and art made twice. Or silence that nobody chose: sound and vibration are half of how it feels, and the AI can't judge either.
 - **Find out early:** put something in front of the eye or the hand before anything is built in that style. What exactly depends on the question: [how to settle taste](#settling-taste-cheaply).
 - **Ways to answer it:** collect what the owner loves and ask what about each. Many rough options at first, few real ones at the end. Compare without saying how each was made, when the method could sway them. One finished corner of the game as the standard for the rest. Hire or license a style that already works.
 - **Beware:** choosing something the phone can't run. Know the limits before you show it.
@@ -160,7 +161,7 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `audience` Nobody else wants it
 
 - **Late, it looks like:** a finished game, and silence.
-- **Find out early:** tell five people who play such games one sentence and one picture, and ask what they think they'd do in it. Look at what the nearest three games are praised and cursed for in their reviews. Search for the title in the stores, as a web address and as a trademark.
+- **Find out early:** tell five people who play such games one sentence and one picture, and ask what they think they'd do in it. Look at what the nearest three games are praised and cursed for in their reviews. Search for the title in the stores, as a web address and as a trademark. Put up one page with a picture and a place to leave an address, and see whether anyone does.
 - **Ways to answer it:** a clearer promise. A narrower player. A different picture. Decide that it is for a few people, which is a good answer if it is said.
 - **Still open:** what strangers do with a store page. This kit has no experience of that.
 - **Title by stage 0, the promise by stage 5.** *Seen: the title was taken.*
@@ -177,14 +178,28 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `clear` They can't tell what to do, what happened, or why not
 
 - **Late, it looks like:** "is it broken?", and words added to explain it.
-- **Find out early:** cover all words and ask what each thing looks like it does. Walk one errand as somebody new. Write every "no" the game can say, with where to go instead.
-- **Ways to answer it:** change the thing before adding words. One touch, one meaning, everywhere. Show what can be done when it can be done. Undo in place of "are you sure?".
+- **Find out early:** [go through it by reading](#read-it-before-anyone-plays-it), thing by thing. Cover all words and ask what each thing looks like it does. Walk one errand as somebody new. Write every "no" the game can say, with where to go instead.
+- **Ways to answer it:** change the thing before adding words. One touch, one meaning, everywhere. Show what can be done when it can be done. Undo in place of "are you sure?". One pattern for back, close, choose and undo on every page. Check that what the words promise is still true, because the game changes under them.
 - **Rules by stage 2, a check that every touch is answered from stage 3, a stranger by stage 4.** *Seen, more than anything else.*
+
+### `sprawl` It was clear with ten things, and isn't with two hundred
+
+- **Late, it looks like:** a menu nobody reads to the end, seven tabs, touching the wrong thing because everything stands close.
+- **Find out early:** fill every list, page and place with ten times what you have now, and look at it. A test can do that.
+- **Ways to answer it:** one way to sort and choose, the same on every page. Show what fits here and now, and put the rest a step away. A limit on how much there can be. Merge kinds. Take something out for each thing that goes in.
+- **One pattern by stage 3, tried full by stage 6.** *Seen: the bag and the list of friends were both designed again once they filled up.*
+
+### `interrupted` Life gets in the way
+
+- **Late, it looks like:** answering a message throws them out of what they were doing, or they come back after a month and don't know what to do.
+- **Find out early:** in the middle of each thing a player can do: lock the phone, take a call, lose the network, close the app, come back after a minute, an hour, a month.
+- **Ways to answer it:** save on the way out and return to the same spot. Short rounds. A line that says where they were. Nothing important that only happens while they look.
+- **By stage 3, and again with each new part.** *Seen: two minutes away ended a trip and closed the page.*
 
 ### `return` There is no reason to come back
 
 - **Late, it looks like:** everything seen on day two, or players faster than you can make things.
-- **Find out early:** divide: hours of making for each minute of play. If it is more than you have, the answer must be a system and not more content. Draw what feeds what, before building.
+- **Find out early:** choose [what lasting means here](#first-what-should-lasting-mean-here). Then divide: hours of making for each minute of play. If it is more than you have, the answer must be a system and not more content. Draw what feeds what, before building.
 - **Ways to answer it:** parts that act on each other. Skill that grows. Things players make. Other people. A story with a question open. Chance within rules. Or be short and end well, which is an honest choice.
 - **Still open:** whether they come back. Only later days tell.
 - **Which of these it is by stage 0, on paper by stage 3, measured in stage 6.** *Seen: "pointless after a day".*
@@ -192,10 +207,16 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `reward` Doing things doesn't feel worth it
 
 - **Late, it looks like:** players do a thing once, get something they can't use, and stop. Or they keep going for the prize and no longer like the play.
-- **Find out early:** for each thing a player does, write what they get, when, and what it lets them do next. Take the prize away and ask whether they'd still do it.
-- **Ways to answer it:** a new ability or place, something to use, a visible change, a surprise, a story moved on, something to show a friend. Mix small and certain with rare and surprising. Decide early what you won't use, such as streaks, countdowns or paid chance.
-- **On paper by stage 3, seen in play by stage 6.**
-- *A short entry on purpose. How rewards, pace and lasting interest work together deserves its own page, and hasn't been written yet.*
+- **Find out early:** one line for each thing a player does: what they get, when, what it lets them do next, and whether they'd do it without the prize.
+- **Ways to answer it:** a new thing to do, something to use, a change that stays, a surprise, an answer from somebody. Or mend the doing itself and give no prize. [All of it](#rewards).
+- **On paper by stage 3, seen in play by stage 6.** *Seen: activities testers found charming, and pointless after a day.*
+
+### `update` An update spoils it for the people already playing
+
+- **Late, it looks like:** "where did my things go?", two friends on different versions who can't meet, a change of numbers that punishes those who played most.
+- **Find out early:** before a change, open real saves from each earlier build and ask what those players lose, see twice, or get all at once.
+- **Ways to answer it:** add and don't take away. Give credit for what they've done already. Bring new things to old players one at a time as well. Say in the game when a newer version is ready. Tell them what changed, in a few lines.
+- **From the first tester, stage 5.** *Seen: the owner had to ask whether a new plan would take away what players had.*
 
 ### `balance` Too hard, too easy, or stuck
 
@@ -206,9 +227,9 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 ### `everyone` Some people can't play it
 
-- **Late, it looks like:** words cut off on small phones, dizziness, colours that can't be told apart, English in every picture.
+- **Late, it looks like:** words cut off on small phones, a tablet turned the wrong way, dizziness, colours that can't be told apart, English in every picture. Or somebody who is hurt by a joke, a name or a sad turn they weren't warned of.
 - **Find out early:** decide the smallest screen, the largest words, and which languages. Try the camera on someone who gets motion sick.
-- **Ways to answer it:** sizes in one file, tested on every page. Shape as well as colour. Nothing told by sound alone. Slow movement as the usual. Words kept apart from pictures and code, even with one language.
+- **Ways to answer it:** sizes in one file, tested on every page. Shape as well as colour. Nothing told by sound alone. Slow movement as the usual. Words kept apart from pictures and code, even with one language. Left hand as well as right. Ask before telling something heavy, and leave living cultures to those they belong to.
 - **Decided by stage 1, checked from stage 3.** *Seen: fast camera moves made the owner dizzy.*
 
 ## Will it hold?
@@ -216,13 +237,13 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 ### `one-way` A choice that everything rests on was made without noticing
 
 - **Late, it looks like:** "we'd have to rewrite it to add that".
-- **Find out early:** name them now: alone or together, turns or real time, flat or 3D, how the phone is held, which devices, which engine, what is saved and where. For each, ask what changes if the answer turns round in three months.
-- **Ways to answer it:** decide, after a test of the riskiest part. Or keep the other way open, if that costs little. Playing together is the dearest to add later: if it's possible at all, keep the rules apart from the picture and make them repeat exactly.
+- **Find out early:** name them now: alone or together, turns or real time, flat or 3D, how the phone is held, which devices and stores, which engine, whose services, what is saved and where, how a player is known. For each, ask what changes if the answer turns round in three months.
+- **Ways to answer it:** decide, after a test of the riskiest part. Or keep the other way open, if that costs little. Playing together is the dearest to add later: if it's possible at all, keep the rules apart from the picture and make them repeat exactly. One maker's services are free and quick, and tie you to that maker: put them behind one file, and give each player an ID of your own from the first build, so that they can be moved.
 - **Settle by stage 0.**
 
 ### `speed` Too slow or too warm on a real device
 
-- **Late, it looks like:** fine for five minutes, stutters after fifteen, and the art has to be made again.
+- **Late, it looks like:** fine for five minutes, stutters after fifteen, and the art has to be made again. Or twenty seconds of loading, memory that only grows, a battery empty by lunch.
 - **Find out early:** the heaviest scene you can fake, on the oldest phone you support, before art is made. Boxes will do.
 - **Ways to answer it:** a [budget](#four-ideas-that-carry-the-rest) shared out from the start, with a check that counts. Fewer, richer things. Steady at a lower rate instead of wavering at a high one. Measure before making anything lighter.
 - **Still open:** many kinds of phones, after an hour, in summer.
@@ -237,23 +258,23 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 ### `breakage` A change here breaks something there
 
-- **Late, it looks like:** fear of touching old code, and testers finding what worked last week.
+- **Late, it looks like:** fear of touching old code, each change slower than the last, and testers finding what worked last week.
 - **Find out early:** before a change, name what else reads the same thing. Join unfinished pieces in a throwaway branch.
-- **Ways to answer it:** few joins, each written down. Rules that run without a screen. Tests of what was promised, run on every change in minutes. Small changes. Split a file when a second person needs it.
+- **Ways to answer it:** few joins, each written down. Rules that run without a screen. Tests of what was promised, run on every change in minutes. Small changes. Split a file when a second person needs it. A tidy hour each week, small and never mixed with new work. Engine and tools fixed to one version, and moved up on purpose.
 - **From stage 1.** *Seen: most faults sat between two parts that were each right.*
 
 ### `repeat` It happens sometimes and nobody can show it
 
 - **Late, it looks like:** "it did it again", and tests that pass on the second try.
 - **Find out early:** run the same thing twice and compare.
-- **Ways to answer it:** one clock, one source of chance, a fixed step in tests. Keep the seed with every report. Record touches and play them back.
+- **Ways to answer it:** one clock, one source of chance, a fixed step in tests. Keep the seed with every report. Record touches and play them back. A way to start the game at any point, in any state, for you and for testers.
 - **From the first line of code, because it's hard to add later. The template has it.** *Seen.*
 
 ### `content` Making things is slow, or they don't match
 
 - **Late, it looks like:** the tenth place takes as long as the first, and looks like another game.
 - **Find out early:** take one of each kind the whole way, from idea to phone, and time it.
-- **Ways to answer it:** content as data, with a check that every line is complete. A page that says how things are drawn, with one finished example. Tools for whatever is made more than ten times. Fewer kinds. Bought or generated art, with its licence written down on the day it arrives.
+- **Ways to answer it:** content as data, with a check that every line is complete. A page that says how things are drawn, with one finished example. Tools for whatever is made more than ten times. Fewer kinds. Bought or generated art, with its licence written down on the day it arrives, in `docs/CREDITS.md`. Tell a story's facts in one place, or two characters will disagree.
 - **One of each by stage 3, tools before stage 6.**
 
 ### `outside` Somebody else's system behaves differently than we think
@@ -272,6 +293,14 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 
 ## Can we get it out and keep going?
 
+### `pay` It can't pay for itself
+
+- **Late, it looks like:** a shop bolted onto a game that wasn't made for one, or costs that go on with nothing coming in.
+- **Find out early:** write what each month costs with nobody, a hundred and a hundred thousand players. Then one sentence on how it earns, or that it won't.
+- **Ways to answer it:** a price. A free part and a paid one. Looks for sale and never advantage. A gift to the world, with the costs kept near nothing: no servers of your own.
+- **Still open:** what anybody will pay. This kit knows nothing about it.
+- **The choice by stage 0, because it shapes the game. The owner's.**
+
 ### `pipe` It's ready, and can't be sent
 
 - **Late, it looks like:** days of waiting for accounts, agreements and signing.
@@ -284,7 +313,15 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 - **Late, it looks like:** turned away at review, or worse, after it.
 - **Find out early:** a page with four lists: what leaves the device, whose work is in it, who it's for (children change everything), how it earns. Read the store's rules against those four, today's version.
 - **Ways to answer it:** collect nothing. Use only what you made or have in writing. Leave the risky part out of the first release. Ask a lawyer when money, children or strangers' words are involved.
-- **The page by stage 0, true again before stage 8. The owner decides.**
+- **The page by stage 0, true again before stage 8. The owner decides. *Seen: where some sounds came from had to be traced afterwards.***
+
+### `safe` A key, an account or something private gets loose, or lost
+
+- **Late, it looks like:** a stranger's build in your name, a personal address in a search result, or a locked account that everything hangs on.
+- **Find out early:** search the repository and its history for names, addresses and keys. Look up the game's name in a search engine and see what strangers see. Ask: if this account were gone tomorrow, what would be lost?
+- **Ways to answer it:** one private repository. Keys only in the service that uses them, each with the least it needs. A check before each commit. An address of the game's own for every link a player sees, so what's behind it can move. Recovery codes on paper, and a copy of everything somewhere else.
+- **What comes from outside isn't trusted:** another player's phone, a stranger's pull request, words a tester wrote. Check size, shape and version, and never let it give orders to an AI.
+- **Stage 0 for the repository, stage 1 for the accounts.** *Seen: the owner found the code all over a search engine.*
 
 ### `see` We don't know what happens out there
 
@@ -306,6 +343,14 @@ Each problem below has the same parts. **Late, it looks like** says how you'd me
 - **Find out early:** write down the [loops](#four-ideas-that-carry-the-rest) and time each. Multiply test minutes by the runs of a busy day.
 - **Ways to answer it:** shorten the longest loop. Test at your end before GitHub does. Bring the owner's questions forward, because the owner is the narrowest place. Go on with what can be undone while you wait.
 - **From stage 1, then each week.** *Seen: $460 worth of runs in a week, about a third of them failed or cancelled.*
+
+### `believe` We're sure of something that isn't so
+
+- **Late, it looks like:** weeks of work resting on "testers love it", "it runs fine" or "the engine is to blame".
+- **Find out early:** ask of every claim: who saw it, on what, and what would we see if it were wrong?
+- **Ways to answer it:** four words for how sure: [proven, measured, estimated, not known](#say-how-sure-you-are). Watch what people do and give less weight to what they say, above all friends, who are kind. Look at the thing itself and not at the report of it. Decide what result would change your mind **before** you look.
+- **About the AI:** it says "done" and "works" in the same voice whether it looked or not. It can't hear, feel or be bored. Its forecasts of how looks would turn out were wrong for two out of four. Ask it for the picture, the number, or what it didn't try.
+- **From stage 0, always.**
 
 ### `memory` What we knew is forgotten, or a guess becomes law
 
@@ -373,6 +418,8 @@ Three rules hold for all of them.
 
 Then answer the **opening decisions**, each with your recommendation, in one message: 1. flat or 3D, and does the view move? 2. the two or three verbs the player does most, 3. what the player is on the screen (a hand, a character, a thing), 4. real time, game time or turns, 5. alone, or with others, and if others then live or not, 6. how the phone is held, with one hand or two, 7. how small the first release is, 8. how it earns, or that it doesn't.
 
+Say in the brief [what lasting means here](#first-what-should-lasting-mean-here), and what the game will never do to keep people.
+
 Then go down [the problems](#using-the-list-for-your-game) with `python3 tools/path.py problems`. For each: the test that will tell, the answer you already have, or why it doesn't apply. Add the two or three this kind of game dies of. Choose the worst and least sure one to test first, even if that means a trial before stage 1.
 
 **Why.** Eight questions answered in one sitting gave enough to start on the same evening. The time to pay for a wrong answer to 5 and 6 is now: playing together and the way the phone is held touch every part.
@@ -411,6 +458,8 @@ Two separate questions. A look can be judged in a picture. A feel can't.
 - `feel-chosen` The owner has used the main action and the camera by hand and wants to keep them.
 
 ## 3. First playable
+
+**Do, on paper first.** The reward table and the arrows from [why people keep playing](#find-out-early), and [a review by reading](#read-it-before-anyone-plays-it).
 
 **Do.** The smallest full round: begin, do the main thing, get something for it, see a change that stays, stop, come back. Placeholder art is fine where it isn't the point. Rules apart from picture, saves as in [3-engineering.md](#saves-the-one-thing-that-must-not-break), a test for each rule.
 
@@ -464,7 +513,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 ## 6. Depth
 
-**Do.** Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
+**Do.** Read [why people keep playing](#why-people-keep-playing). Look for what people liked **unasked** and build on that. Before adding, answer for each new thing: Does it lead somewhere? Does it change something already there? What does it cost the screen, the frame and the player's head? Which pillar? Prefer the third use of a thing that exists to a new thing.
 
 - **An order for new things.** Everything can ship at once. The player meets it one at a time, each opened by using the one before.
 - **An automatic player** that lives through weeks or a hundred rounds by the rules alone, in minutes. It finds dead ends, piles of useless stuff, stretches with nothing new, and saves that grow too large. See [3-engineering.md](#the-automatic-player).
@@ -481,7 +530,7 @@ Keep `docs/TESTERS.md`: what was said, on which build, what came of it.
 
 **Do.** Freeze: nothing new, only mends. Go down `docs/PROMISES.md` and prove every line on the **exact version** that goes out: strangers' touches, damaged saves, saves from every earlier build, largest words, smallest phone, no sound, no network, a full phone, a call in the middle. Measure a real phone for 20 minutes, warm.
 
-Write down what leaves the phone, and make the privacy page say exactly that.
+Write down what leaves the phone, and make the privacy page say exactly that. Go through `docs/CREDITS.md`: every licence that asks to be named is shown in the game, the engine's first.
 
 **Gate**
 - `promises-proven` Every line of `docs/PROMISES.md` has a proof from this version, or a written "not proven, because".
@@ -550,6 +599,7 @@ Then choose a way by what is open:
 | Which of a few directions? | [A card](#a-card) |
 | The owner has an idea | [The need behind it](#the-need-behind-it) |
 | Is this new thing any good? | [Borrow a lens](#borrow-a-lens) |
+| What did we forget? | [Read it before anyone plays it](#read-it-before-anyone-plays-it) |
 | Somebody sent an article or a trend | [True, untrue, ours](#true-untrue-ours) |
 
 ---
@@ -630,6 +680,22 @@ Before building something new, look at it through a few known questions. They fi
 - **The toddler:** touch everything. Does each thing answer?
 - **The look-away:** put the phone down for a minute. Did that cost the player anything? For a calm game it mustn't. For a tense one, is it meant to?
 - **The third time:** is it still pleasant when you've done it three times in a row?
+
+### Read it before anyone plays it
+
+A review by reading, with no player and no phone. After one, 52 past reports from testers were sorted again: about 36 could have been found this way first. (One person's judgement, looking back.) Do it on paper before building a part, and again when it's in.
+
+**1. Things and actions.** List every thing a player can meet or own. For each: can they name it, find it, move it, use it, sort many of them, undo it, give it away? Each gap is on purpose, or a fault.
+
+**2. Guide words.** For each step a player takes: what if it doesn't happen, there's too much, too little, too early, too late, twice, or backwards?
+
+**3. Is it true?** Hold every sentence in the game against what the game does today.
+
+**4. The known rules** for software people use: it says what's going on, speaks plainly, lets them back out, prevents slips, looks the same everywhere, doesn't make them remember. Then the platform's own advice on access for all.
+
+**5. Others' complaints.** Look at what players of the nearest three games wish for. They tested it for you.
+
+Sort what you find: clear faults are mended at once. What changes how the game plays goes to the owner as a list in order, the first few recommended.
 
 ### True, untrue, ours
 
@@ -870,6 +936,12 @@ Begin a week before you want it. Apple's first review can take from hours to day
 8. Crashes and feedback on the same day. Then raise the limit.
 9. `close` switches the link off. People who joined keep the game.
 
+**Who tries what.** Someone in your team's own group gets every build at once. To see what the public sees, open the public link on a second Apple account or phone. One phone holds one version at a time.
+
+**Getting people there.** One page on the game's own address: the best picture, one sentence, one button. Before the link is on, the button collects addresses, which makes you the keeper of people's data: say what it's for, use it for nothing else, and give every message a way out. Pictures come from the real game, taken again when the game has changed. Send the link to the waiting list in parts, so the first fault meets fifty people and not all of them. How well any of this brings players, this kit doesn't know.
+
+**Links last longer than you think.** An invitation someone kept points where it pointed that day. Every link a player can see goes through the game's own address from the first build.
+
 Later builds go the same way, often without a full review. A TestFlight build stops working after 90 days, so keep them coming.
 
 ## When Apple says no
@@ -905,6 +977,8 @@ Most of the game is written by AI sessions that forget everything when they end.
 | `docs/DESIGN.md` | How it looks, feels and guides, as rules | When a choice makes a rule |
 | `docs/PROMISES.md` | What must hold, and its proof | With each promise and each proof |
 | `python3 tools/path.py problems` | What could go wrong, how we'll find out, what we know by now. Kept in `docs/path-log.json` | With each test, and looked at each week |
+| `docs/LATER.md` | Ideas kept for later, in the owner's words | When one comes |
+| `docs/CREDITS.md` | Whose work is in the game, under which licence | The day it is added |
 | `docs/TESTERS.md` | What people said, and what came of it | With each report |
 
 - **One home for each fact.** Everything else links there. Two copies disagree within a day.
@@ -915,11 +989,25 @@ Most of the game is written by AI sessions that forget everything when they end.
 ## One session's day
 
 1. `python3 tools/path.py` and `docs/NOW.md`. Look at open pull requests.
-2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what we're least sure of and how we'll find out, what was decided, the steps. Half a page. The [five questions](#before-each-piece-of-work) are the short form. Small mends need none.
+2. **Write the plan before building,** in the pull request or in `NOW.md`: the owner's words, the need, what we're least sure of and how we'll find out, what was decided, the steps. Half a page. The [six questions](#before-each-piece-of-work) are the short form. Small mends need none.
 3. Work on a branch. Run the tests you touched as you go, and all of them once before you push. That costs nothing. GitHub's do.
 4. **Save part-way,** at least each time a step is done and before anything long. Unfinished code on a branch is fine. An allowance can run out in the middle of a sentence.
 5. Mark the pull request ready when it is finished. That is when the full check runs.
 6. Before you stop: `NOW.md` says the next step so exactly that somebody else could do it.
+
+## When ideas come faster than they can be built
+
+A good owner sends ten a day. Building each as it comes gives ten half things. Losing one costs trust.
+
+1. **Answer each the same day:** now, after this, later, or no and why. A fault people meet comes before any idea.
+2. **"Later" is a list** in `docs/LATER.md`, in the owner's words, with the day. Nobody starts from it without a yes.
+3. **Look for the one behind several.** Five wishes about the bag were one problem: choosing from many things.
+4. **Every so often, go through all of it together:** what has the same cause, what is still true, what did we promise and forget?
+5. **Say what an idea pushes out.** "This in the next build means that isn't." Then the owner chooses.
+
+## Changing the AI
+
+Another account, or another maker's AI, should be able to carry on tomorrow. It will if the reasons are in the repository as well as the results. Pages, pictures and chats that live with one AI aren't there for the next, and it won't tell you so: it will make a thinner version and sound just as sure. Try the change once, early, when nothing hangs on it.
 
 ## Several sessions at once
 
@@ -982,6 +1070,20 @@ From one game, over five days. Each line changed how somebody works, and most co
 | Pages without a way back, and words cut off on small phones | Found by testers, one page at a time | Every page is checked on every size | Check: `fits_test` |
 | Mended the one object a tester named | The same fault was reported on three more | Find everything like it | Gate 5 |
 
+| The bag and the friends list were made for ten things and got many more | Both designed again | Fill every page with ten times as much before calling it done | Rule |
+| Answering a message sent the player home and closed the page | Found by going through it part by part, and not by a test | Try being interrupted in the middle of everything | Rule |
+| Words said "only the light changes", and by then it changed more | Players told something untrue | Hold every sentence against the game before a build | Rule |
+| Faults were looked for by playing only | 36 of 52 reports could have been found by reading first | [A review by reading](#read-it-before-anyone-plays-it) before anything is built | Stage 3 |
+
+## Keeping people
+
+| What happened | What it cost | The rule | Kept by |
+| --- | --- | --- | --- |
+| 280 things to make, and only 6% used something the player had made | A late rebuild of how crafts connect | Draw the arrows before the second craft | Rule |
+| Long evenings met 90 new things on the first one, and had 3 left after the third | The most eager players ran dry first | Plan for a short player and a long one | Gate 6 |
+| "When is this finished?", about the activity people liked most | A redesign of something already loved | Show how much is left, in the thing itself | Rule |
+| Friends had to be online at the same minute | The owner called it impractical, and it was built again | Design for people who are busy | Rule |
+
 ## Building
 
 | What happened | What it cost | The rule | Kept by |
@@ -1005,6 +1107,7 @@ From one game, over five days. Each line changed how somebody works, and most co
 | "Don't send yet" was a note | It took luck that no session missed it | A hold that the build itself reads | Check: `check_hold.py` |
 | A new service wasn't linked to the app at Apple, and the error said something else | An hour and a half, with testers waiting | Rehearse signing the day a service is added, not the day of the build | Rule |
 | Crashes at 11 at night were noticed at 10 the next morning, by chance | Ten hours of testers crashing | Collected by itself, every few hours | `feedback.yml` |
+| Invitations and pages showed the address of the code | Players' first sight of the game was a repository. Old links point there still | Every link goes through the game's own address from the first build | Rule |
 | Another account couldn't open the first one's pages, and drew its own thin version | Trust, and a rebuild of the notes | The repository is the only memory | Rule |
 | The owner's yes, wait, no and stop came within one minute | Nothing, because nothing had been started | After "wait", nothing outward until a new go | Rule |
 
@@ -1023,3 +1126,133 @@ From one game, over five days. Each line changed how somebody works, and most co
 ## Not known yet
 
 Written before that game reached the store. Nothing here says how to sell a game, earn with it or keep strangers playing, and the ten-minute script had not been tried with a stranger. When a game gets further, add what it taught.
+
+---
+
+# Why people keep playing
+
+Rewards, pace, depth and coming back. Four of [the problems](#the-problems-every-game-meets) meet here: `fun`, `reward`, `return` and `balance`.
+
+They are easy to put off, because the first build needs none of it. That is why they surface late, as "it's lovely, and I stopped". Most can be settled on paper before a line is built, and the rest by a script.
+
+**What is behind this page.** One game, a handful of testers, a few days, and an automatic player that lived for months. It shows where people got bored, stuck or delighted. It doesn't show that strangers stay for months. Where a line is ordinary practice and not something seen, it says *(practice)*.
+
+## First, what should lasting mean here?
+
+Not every game should last. Choose one, and write it in `docs/BRIEF.md`:
+
+| It lasts because | People come back for | You have to keep making |
+| --- | --- | --- |
+| It ends well | The end. Then they tell a friend | Nothing, once it's done |
+| You get better | Skill, a cleaner run | Little. The challenge has to be deep |
+| It's never the same twice | What will it be this time? | Rules that combine, and lots of testing |
+| It becomes yours | What they've built or raised | New things that work with the old ones |
+| People you like are there | Each other | Reasons to meet, and care for behaviour |
+| The story goes on | What happens next | Chapters, for ever. The dearest |
+
+**The sum to do on day one:** hours of making for each minute of play, times how long you promise. If it's more than you have, choose another row or promise less.
+
+## The three lengths
+
+Something has to pay off at each length, or there is a hole where people leave.
+
+| Length | The question | Write down |
+| --- | --- | --- |
+| **A moment**, seconds | Is doing it nice, with no prize? | The one action, and what makes it feel good |
+| **A sitting**, minutes to an hour | Did I get somewhere? | What is finished when they put it down, and what is left half open |
+| **The long run**, weeks or a hundred rounds | Is it still going somewhere? | What is different on day 2, 7 and 30, or in round 2, 10 and 50 |
+
+Test the moment by hand, the sitting with one person, the long run with a script. A strong moment can carry a weak long run for days. Nothing carries a weak moment.
+
+## Rewards
+
+**What can a reward be?** Look at which of these you use. Most first versions lean on two.
+
+- **A new thing to do.** The strongest, because it makes more play.
+- **Something you can use,** in more than one place.
+- **A change you can see** that stays.
+- **Someone's answer.** A character, a friend, the world itself notices.
+- **Knowing more:** a secret, a page filled in, the next bit of story.
+- **A surprise.**
+- **Something to show.**
+- **The doing itself.** If this is missing, the others are wages.
+
+**The table to make before building.** One line for each thing a player can do:
+
+| They do | They get | At once or later | What it lets them do next | Would they do it without the prize? |
+| --- | --- | --- | --- | --- |
+
+- An empty "next" is a dead end. In the first game testers found exactly those, and called them pointless after a day.
+- A "no" in the last column means mend the doing before raising the prize. A bigger prize hides a dull action for a while and then stops working.
+- The same reward in every line means it will feel flat, however large.
+
+**Rules that held up**
+
+- **Answer at once, in proportion.** A small sound for a small thing. Keep the big moment for something big.
+- **Certain and surprising, both.** A sure way to get anything needed, and now and then something nobody expected. If luck decides, put a floor under it: after so many tries it comes.
+- **Say how much is left,** in the thing itself where you can. "When is this finished?" was the first question about the activity people loved most.
+- **Let them see the next thing** before they can have it, as a shape, with what it takes. Not all of them, only the next.
+- **Don't pay for what they enjoy already.** A prize can turn play into work. *(practice)*
+
+**Decide early what you won't do,** and why. Streaks that punish a missed day, countdowns, paid chance, energy that runs out, guilt from a character who waited: they raise numbers and cost goodwill, some are against store rules or the law in places, and children play. Whatever you choose, let the owner choose it knowingly, on day one. *(practice, and the first game left all of them out)*
+
+## Depth: more from what's there
+
+Adding a thing gives one evening. Adding a **connection** gives something to every thing it touches.
+
+- **Draw the arrows.** Every material, place, person and tool, with an arrow to each thing it is used for. No arrow out: a dead end. One arrow in and one out: thin. It is quick on paper and shows more than any list.
+- **Count the layers.** Of all the things a player can make or win, how many go into something else? There it was 6% of 280 before anybody counted, though each looked fine alone.
+- **Few bases, many uses.** The third use of something known beats a new thing with one. It costs less to make, to draw and to learn.
+- **Stop at three steps** from what you find to what you want, unless making is the whole game. Longer chains feel like work.
+- **Let work done now save work later.** Something the player set up should go on helping.
+- **Keep the loved part by hand, let the dull part go away.** Ask of each chore: do they like it the tenth time? If not, let the game take it over once they've earned that.
+
+**When people love something, don't make ten more of it.** Give that one thing a small mechanism of its own: a choice with a result, techniques that open by doing it, something from elsewhere it needs, something elsewhere that needs it. Leave alone the activities nobody mentions.
+
+How to find what they love: listen for what is said **unasked**, and look at what they do when nothing asks them to.
+
+## Pace: when each thing arrives
+
+Building order and meeting order are different things. Everything can be in the build. The player meets it one at a time.
+
+1. **Each new thing follows from something they just did,** not from the calendar.
+2. **One queue decides.** If several could come, the first in line does, and the rest wait for a pause. Without this, each part announces itself and they arrive together.
+3. **The next tool comes once the last one has been used.** Always leave a second way in, so that overlooking one locks nothing.
+4. **What can be found is never announced.**
+5. **Whatever costs more than one short sitting can be begun** and filled bit by bit.
+6. **Nothing that players already have gets locked** when you change this later.
+
+**Plan for two players.** One has twenty minutes an evening, the other three hours. One pace can't suit both, and the average suits neither. In the first game, long evenings met 90 new things on the first one and had 3 left after the third, while short evenings were about right. Slowing everything down would have spoiled it for those it suited. The answer was larger projects for the long evenings, in stages, each changing something you can see.
+
+**When one tester says it's too fast,** measure before you change it. They were right, for one kind of player.
+
+## Coming back
+
+- **Leave something open** at the end of a sitting that they'd like to see. Wanting to know beats being told to return.
+- **The way back in is short:** what happened, where was I, one thing to do. After a month they've forgotten the controls as well.
+- **What does being away cost?** Decide on purpose. For a calm game: nothing. For any game: never what they made.
+- **A message from outside the game** only for something a person would want to hear, such as a friend's visit. Each kind can be switched off. Ask for permission when they first do the thing it's about, not at the start.
+
+## Together
+
+If others are part of why it lasts, and only then:
+
+- Is it any good with one friend? With none?
+- Must both be there at once? People are busy. Visits, gifts and messages that wait are used more easily than meetings. The first game began with "both online at the same minute", and the owner sent it back.
+- What can one give that the other can't get alone, without anyone being stuck for lack of friends?
+- Can someone be hurt by it? See `people` in the problems.
+
+## Find out early
+
+| When | What | Costs |
+| --- | --- | --- |
+| Stage 0 | Which row it lasts by, and the making sum | An hour |
+| Stage 2 | The moment, by hand, with no prize | A trial |
+| Stage 3 | The reward table, the arrows, the first ten things in the order they are met | An evening, on paper |
+| Stage 4 | Where the first sitting ends, and what is left open | One person |
+| Stage 6 | [The automatic player](#the-automatic-player), short evenings and long ones, for as long as you promise | A script, then minutes a run |
+| Stage 6 | Did anyone come back unasked, and for what? | Patience. Nothing else tells you |
+
+**What the script should print:** new things met in each sitting, the longest stretch without one, what piles up, what was never used, when each stage opened, and the share of players who never got there. It has no taste. It finds holes, never fun.
+
+**Balance** works the same way. Keep all numbers in one file, change one kind at a time, and run the same hundred lives before and after.

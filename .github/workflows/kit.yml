@@ -1,7 +1,7 @@
 name: Kit
 
-# Proves that the kit does what it says: its links and stages, and that a game made from the template passes its own tests and
-# opens on an iPhone simulator. This repository is public, so the Mac costs nothing.
+# Proves that the kit does what it says: its links and stages, and that a game made from the template passes its own tests.
+# iphone.yml does the same on a Mac.
 on:
   push:
   workflow_dispatch:
@@ -33,35 +33,3 @@ jobs:
         working-directory: ${{ env.GAME }}
       - run: python3 tools/path.py all
         working-directory: ${{ env.GAME }}
-
-  mac:
-    name: The same game on an iPhone simulator
-    runs-on: xcode-27
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v7
-      - run: python3 tools/new_game.py "Tin Moon" --bundle com.example.tinmoon --to "$GAME"
-      - uses: actions/cache@v6
-        with:
-          path: ~/.cache/godot-for-games
-          key: godot-${{ runner.os }}-${{ hashFiles('template/scripts/install-godot.sh', 'template/scripts/godot.sha512') }}
-      - name: Use the released Xcode
-        run: |
-          if [ -d /Applications/Xcode_27.app ]; then sudo xcode-select -s /Applications/Xcode_27.app; fi
-          xcodebuild -version
-      - run: scripts/export-ios.sh 1.1
-        working-directory: ${{ env.GAME }}
-      - run: scripts/archive-ios.sh 1.1 CODE_SIGNING_ALLOWED=NO
-        working-directory: ${{ env.GAME }}
-      - name: Open it in a simulator
-        timeout-minutes: 25
-        run: scripts/try-in-simulator.sh build/Game.xcarchive/Products/Applications/Game.app
-        working-directory: ${{ env.GAME }}
-      - uses: actions/upload-artifact@v7
-        if: failure()
-        with:
-          name: iphone-logs
-          path: |
-            made/tin-moon/build/*.log
-            made/tin-moon/build/simulator/*.log*
-          retention-days: 7

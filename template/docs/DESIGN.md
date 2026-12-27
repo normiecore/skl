@@ -18,5 +18,16 @@ Rules somebody else could build from. Each has a reason, and a link to its decis
 - Whatever the game asks for can be found again in one place.
 - For every new thing: what is it, what do I do with it, how do I undo it?
 
+## Pages and lists
+- One way to go back, close, choose and undo, the same on every page.
+- Every list is looked at with ten times as much in it.
+
+## Voice
+- *(after stage 3)* Who is speaking, in three words. How long a line may be. Five lines the owner loves, and one that is wrong and why.
+- What the words promise is true today.
+
+## The order in which things are met
+- *(from stage 3)* What | what the player did just before | about when. One queue decides, one new thing at a time.
+
 ## For everyone
 - Works with the largest words, less movement, and no sound. Nothing is told by colour alone.

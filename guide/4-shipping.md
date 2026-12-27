@@ -71,6 +71,12 @@ Begin a week before you want it. Apple's first review can take from hours to day
 8. Crashes and feedback on the same day. Then raise the limit.
 9. `close` switches the link off. People who joined keep the game.
 
+**Who tries what.** Someone in your team's own group gets every build at once. To see what the public sees, open the public link on a second Apple account or phone. One phone holds one version at a time.
+
+**Getting people there.** One page on the game's own address: the best picture, one sentence, one button. Before the link is on, the button collects addresses, which makes you the keeper of people's data: say what it's for, use it for nothing else, and give every message a way out. Pictures come from the real game, taken again when the game has changed. Send the link to the waiting list in parts, so the first fault meets fifty people and not all of them. How well any of this brings players, this kit doesn't know.
+
+**Links last longer than you think.** An invitation someone kept points where it pointed that day. Every link a player can see goes through the game's own address from the first build.
+
 Later builds go the same way, often without a full review. A TestFlight build stops working after 90 days, so keep them coming.
 
 ## When Apple says no

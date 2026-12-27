@@ -12,7 +12,7 @@ from pathlib import Path
 
 KIT = Path(__file__).resolve().parent.parent
 ONE = KIT / "KIT-IN-ONE-FILE.md"
-PARTS = ["AGENTS.md"] + [f"guide/{n}" for n in ("0-problems.md", "1-path.md", "2-deciding.md", "3-engineering.md", "4-shipping.md", "5-working.md", "6-lessons.md")]
+PARTS = ["AGENTS.md"] + [f"guide/{n}" for n in ("0-problems.md", "1-path.md", "2-deciding.md", "3-engineering.md", "4-shipping.md", "5-working.md", "6-lessons.md", "7-lasting.md")]
 LINK = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
 # Shapes of private things. Names can't be known here, because writing them down would give them away.
 PRIVATE = {

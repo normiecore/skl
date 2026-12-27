@@ -42,6 +42,7 @@ Then choose a way by what is open:
 | Which of a few directions? | [A card](#a-card) |
 | The owner has an idea | [The need behind it](#the-need-behind-it) |
 | Is this new thing any good? | [Borrow a lens](#borrow-a-lens) |
+| What did we forget? | [Read it before anyone plays it](#read-it-before-anyone-plays-it) |
 | Somebody sent an article or a trend | [True, untrue, ours](#true-untrue-ours) |
 
 ---
@@ -122,6 +123,22 @@ Before building something new, look at it through a few known questions. They fi
 - **The toddler:** touch everything. Does each thing answer?
 - **The look-away:** put the phone down for a minute. Did that cost the player anything? For a calm game it mustn't. For a tense one, is it meant to?
 - **The third time:** is it still pleasant when you've done it three times in a row?
+
+### Read it before anyone plays it
+
+A review by reading, with no player and no phone. After one, 52 past reports from testers were sorted again: about 36 could have been found this way first. (One person's judgement, looking back.) Do it on paper before building a part, and again when it's in.
+
+**1. Things and actions.** List every thing a player can meet or own. For each: can they name it, find it, move it, use it, sort many of them, undo it, give it away? Each gap is on purpose, or a fault.
+
+**2. Guide words.** For each step a player takes: what if it doesn't happen, there's too much, too little, too early, too late, twice, or backwards?
+
+**3. Is it true?** Hold every sentence in the game against what the game does today.
+
+**4. The known rules** for software people use: it says what's going on, speaks plainly, lets them back out, prevents slips, looks the same everywhere, doesn't make them remember. Then the platform's own advice on access for all.
+
+**5. Others' complaints.** Look at what players of the nearest three games wish for. They tested it for you.
+
+Sort what you find: clear faults are mended at once. What changes how the game plays goes to the owner as a list in order, the first few recommended.
 
 ### True, untrue, ours
 
